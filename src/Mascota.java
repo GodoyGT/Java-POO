@@ -11,5 +11,18 @@ public class Mascota {
     this.edad = edad;
     }
 
+    public void mostrarinfo(){
+        
+        System.out.println("Nombre: " + nombre);
+        System.out.println("Nombre: " + nombre);
+        System.out.println("Nombre: " + nombre);
+
+        System.out.println("-------------------------");
+    }
+
+    
+
+
+
 
 }
