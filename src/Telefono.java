@@ -15,12 +15,19 @@ public class Telefono {
     private String modelo;
     private double precio;
 
-    public Telefono(string marca, string modemlo, double precio){
+    public Telefono(String marca, String modelo, double precio){
         
         this.marca = marca;
         this.modelo = modelo;
         this.precio = precio;
     }
-
-
+    public String getMarca(){
+        return marca;
+    }
+    public String getModelo(){
+        return modelo;
+    }
+    public double getPrecio(){
+        return precio;
+    }
 }
