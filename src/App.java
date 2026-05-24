@@ -2,7 +2,7 @@ public class App {
 
     public static void main(String[] args){
         
-        Telefono telefono1 = new Telefono("Smsung", "A15", 250.0)
+        Telefono telefono1 = new Telefono("Smsung", "A15", 250.0);
         telefono1.mostrarInfo();
 
         telefono1.setMarca("Xiaomi");
