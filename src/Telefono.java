@@ -14,4 +14,13 @@ public class Telefono {
     private String marca;
     private String modelo;
     private double precio;
+
+    public Telefono(string marca, string modemlo, double precio){
+        
+        this.marca = marca;
+        this.modelo = modelo;
+        this.precio = precio;
+    }
+
+
 }
