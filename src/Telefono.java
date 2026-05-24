@@ -15,38 +15,56 @@ public class Telefono {
     private String modelo;
     private double precio;
 
-    public Telefono(String marca, String modelo, double precio){
-        
+    // Constructor
+    public Telefono(String marca, String modelo, double precio) {
+
         this.marca = marca;
         this.modelo = modelo;
         this.precio = precio;
     }
 
-    public String getMarca(){
+    // Getters
+    public String getMarca() {
         return marca;
     }
-    public String getModelo(){
+
+    public String getModelo() {
         return modelo;
     }
-    public double getPrecio(){
+
+    public double getPrecio() {
         return precio;
     }
 
-    public void setmarca(String marca){
+    // Setters
+    public void setMarca(String marca) {
         this.marca = marca;
     }
-    public void setModelo(String modelo){
+
+    public void setModelo(String modelo) {
         this.modelo = modelo;
     }
+
     public void setPrecio(double precio) {
 
-    if (precio >= 0) {
+        if (precio >= 0) {
 
-        this.precio = precio;
+            this.precio = precio;
 
-    } else {
+        } else {
 
-        System.out.println("Error: El precio no puede ser negativo");
+            System.out.println("Error: El precio no puede ser negativo");
+        }
     }
+
+    // Metodo mostrar informacion
+    public void mostrarInfo() {
+
+        System.out.println("Marca: " + marca);
+        System.out.println("Modelo: " + modelo);
+        System.out.println("Precio: " + precio);
+
+        System.out.println("----------------------");
     }
 }
+
