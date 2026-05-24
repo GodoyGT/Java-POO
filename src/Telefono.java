@@ -21,6 +21,7 @@ public class Telefono {
         this.modelo = modelo;
         this.precio = precio;
     }
+
     public String getMarca(){
         return marca;
     }
@@ -29,5 +30,23 @@ public class Telefono {
     }
     public double getPrecio(){
         return precio;
+    }
+
+    public void setmarca(String marca){
+        this.marca = marca;
+    }
+    public void setModelo(String modelo){
+        this.modelo = modelo;
+    }
+    public void setPrecio(double precio) {
+
+    if (precio >= 0) {
+
+        this.precio = precio;
+
+    } else {
+
+        System.out.println("Error: El precio no puede ser negativo");
+    }
     }
 }
